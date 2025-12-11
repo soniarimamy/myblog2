@@ -1,0 +1,9 @@
+version: "3.8"
+
+services:
+  myblog:
+    image: rochel05/myblog:latest
+    build: .
+    ports:
+      - "8080:80"
+    container_name: myblog
